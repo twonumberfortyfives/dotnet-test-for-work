@@ -1,0 +1,25 @@
+# Выходные папки после сборки (Build outputs)
+bin/
+obj/
+
+# Папки VS Code
+.vscode/
+# Если хочешь сохранить настройки запуска (launch.json), 
+# закомментируй строку выше, добавив # в начало.
+
+# Временные файлы Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
+
+# Результаты тестов
+TestResults/
+
+# Локальные файлы настроек (секреты)
+appsettings.Development.json
+appsettings.Local.json
