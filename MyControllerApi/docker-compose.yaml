@@ -1,0 +1,27 @@
+services:
+  api:
+    build: .
+    ports:
+      - "5000:8080"
+    volumes:
+      - .:/app
+
+  db:
+    image: postgres
+    restart: always
+    ports:
+      - "5432:5432"
+    volumes:
+      - source: ./db
+        target: /data/postgres
+        type: bind
+        bind:
+          create_host_path: true
+    environment:
+      POSTGRES_PASSWORD: postgres
+
+  adminer:
+    image: adminer
+    restart: always
+    ports:
+      - 8080:8080

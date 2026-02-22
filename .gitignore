@@ -23,3 +23,6 @@ TestResults/
 # Локальные файлы настроек (секреты)
 appsettings.Development.json
 appsettings.Local.json
+
+MvcApp/
+Api/
